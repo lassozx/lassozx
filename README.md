@@ -29,9 +29,9 @@
 
 <h2 align="center">✦ Tech Stack &amp; Tools</h2>
 
-<p align="center"><strong>Languages &amp; Frontend</strong></p>
+<p align="center"><strong>Frontend</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,c,go,html,css,react,tailwind,bootstrap&amp;theme=dark&amp;perline=9" alt="JavaScript, TypeScript, C, Go, HTML, CSS, React, Tailwind CSS and Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=ts,react,tailwind&amp;theme=dark&amp;perline=9" alt="TypeScript, React, Tailwind CSS" />
 </p>
 
 <p align="center"><strong>Backend &amp; Databases</strong></p>
