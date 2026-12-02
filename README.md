@@ -36,7 +36,7 @@
 
 <p align="center"><strong>Backend &amp; Databases</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,sqlite,prisma&amp;theme=dark" alt="Node.js, Express, MySQL, PostgreSQL, SQLite and Prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,sqlite,prisma&amp;theme=dark" alt="Node.js, MySQL, PostgreSQL, SQLite and Prisma" />
 </p>
 
 <p align="center"><strong>Development Tools</strong></p>
