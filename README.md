@@ -41,8 +41,7 @@
 
 <p align="center"><strong>Development Tools</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,webstorm,linux,docker&amp;theme=dark" alt="Git, GitHub, VS Code, WebStorm, Linux and Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/goland/goland-original.svg" width="48" height="48" alt="GoLand" title="GoLand" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker&amp;theme=dark" alt="Git, GitHub, VS Code, Linux and Docker" />
 </p>
 
 <p align="center"><sub>Technologies I have worked with or am currently exploring. This isn't a claim of expert proficiency.</sub></p>
